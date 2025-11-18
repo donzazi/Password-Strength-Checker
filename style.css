@@ -1,0 +1,82 @@
+body {
+    font-family: 'tahoma', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(180deg, #111a29, #2ebde5);
+}
+
+.container {
+    background: #1e2a3a;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e4bc87;
+}
+
+.input-wrapper {
+    display: flex;
+    width: 100%;
+}
+
+input[type="password"],
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px 0 0 8px;
+    border: none;
+    outline: none;
+}
+
+.toggle-btn {
+    width: 80px;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    background: #e4bc87;
+    color: #111a29;
+    font-weight: bold;
+    transition: background 0.3s; 
+}
+
+.toggle-btn:hover {
+    background: #2ebde5;
+    color: #111a29;
+}
+
+.strength-bar {
+    margin-top: 15px;
+    height: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+
+.strength-segment {
+    height: 100%;
+    border-radius: 4px;
+    background: #333;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.strength-segment.active {
+    background-color: currentColor;
+    box-shadow: 0 0 12px currentColor;
+}
+
+.strength-text {
+    text-align: center;
+    margin-top: 12px;
+    font-weight: bold;
+    visibility: hidden;
+    color:#e4bc87;
+}
